@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<title>Soume Computing | Нэвтрэх</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",sans-serif;
+}
+
+body{
+    height:100vh;
+    background:radial-gradient(circle at top,#1b1f27,#0a0c10 65%);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+}
+
+/* ===== LOGIN CARD ===== */
+.login-card{
+    width:420px;
+    padding:40px;
+    border-radius:28px;
+    background:linear-gradient(
+        145deg,
+        rgba(255,255,255,0.09),
+        rgba(255,255,255,0.02)
+    );
+    backdrop-filter:blur(25px);
+    box-shadow:
+        0 40px 90px rgba(0,0,0,0.7),
+        inset 0 1px 1px rgba(255,255,255,0.2);
+    animation:fadeIn 1s ease;
+}
+
+/* ===== TITLE ===== */
+.login-card h1{
+    text-align:center;
+    font-size:28px;
+    margin-bottom:8px;
+}
+
+.subtitle{
+    text-align:center;
+    font-size:14px;
+    opacity:.7;
+    margin-bottom:35px;
+}
+
+/* ===== INPUT ===== */
+.input-box{
+    position:relative;
+    margin-bottom:30px;
+}
+
+.input-box input{
+    width:100%;
+    padding:16px 55px 16px 18px;
+    border-radius:18px;
+    border:none;
+    background:rgba(255,255,255,0.08);
+    color:white;
+    font-size:15px;
+}
+
+.input-box input::placeholder{
+    color:rgba(255,255,255,0.5);
+}
+
+.input-box input:focus{
+    outline:none;
+    box-shadow:0 0 0 2px rgba(0,255,200,.45);
+}
+
+/* ===== ARROW BUTTON ===== */
+.arrow-btn{
+    position:absolute;
+    right:8px;
+    top:50%;
+    transform:translateY(-50%);
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    border:none;
+    cursor:pointer;
+    background:linear-gradient(135deg,#00ffc6,#00b3ff);
+    color:#000;
+    font-size:16px;
+    transition:.3s;
+}
+
+.arrow-btn:hover{
+    transform:translateY(-50%) scale(1.12);
+}
+
+/* ===== DIVIDER ===== */
+.divider{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:25px;
+    opacity:.5;
+}
+
+.divider span{
+    flex:1;
+    height:1px;
+    background:rgba(255,255,255,.3);
+}
+
+.divider p{
+    font-size:12px;
+}
+
+/* ===== SOCIAL BUTTON ===== */
+.social-btn{
+    width:100%;
+    padding:14px 18px;
+    border-radius:18px;
+    background:rgba(255,255,255,0.06);
+    border:none;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    cursor:pointer;
+    margin-bottom:14px;
+    transition:.3s;
+}
+
+.social-btn i{
+    margin-right:10px;
+}
+
+.social-btn:hover{
+    background:rgba(255,255,255,0.12);
+    transform:translateY(-2px);
+}
+
+/* ===== SIGNUP ===== */
+.signup{
+    text-align:center;
+    font-size:13px;
+    margin-top:20px;
+    opacity:.7;
+}
+
+.signup a{
+    color:#00ffc6;
+    text-decoration:none;
+}
+
+.signup a:hover{
+    text-decoration:underline;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px) scale(.95);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:480px){
+    .login-card{
+        width:90%;
+        padding:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-card">
+
+    <h1>Тавтай морил</h1>
+    <p class="subtitle">Өөрийн бүртгэлд нэвтэрнэ үү</p>
+
+    <div class="input-box">
+        <input type="email" placeholder="Имейл хаяг">
+        <button class="arrow-btn">
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+    </div>
+
+    <div class="divider">
+        <span></span>
+        <p>ЭСВЭЛ</p>
+        <span></span>
+    </div>
+
+    <button class="social-btn">
+        <i class="fa-brands fa-google"></i>
+        Google-ээр нэвтрэх
+        <span>→</span>
+    </button>
+
+    <button class="social-btn">
+        <i class="fa-brands fa-x-twitter"></i>
+        X-ээр нэвтрэх
+        <span>→</span>
+    </button>
+
+    <p class="signup">
+        Бүртгэлгүй юу? <a href="#">Шинээр бүртгүүлэх</a>
+    </p>
+
+</div>
+
+</body>
+</html>
+
